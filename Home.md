@@ -16,7 +16,7 @@ Ther are som text editors with integrated or additional support of some code bea
 
 If you want the power of an IDE, then have a look at 
 - eclipse
-- Visual Studio Code with vscode-standardjs
+- Visual Studio Code with Node.js and vscode-standardjs plugin
 - IntelliJ IDEA (but no JavaScript support in the community edition)
 - more: https://standardjs.com/#are-there-text-editor-plugins
 
